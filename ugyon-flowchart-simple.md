@@ -1,4 +1,4 @@
-# Ugyon / OBILAK — Simplified System Flowchart
+# Ugyon  — Simplified System Flowchart
 
 ```mermaid
 flowchart LR
