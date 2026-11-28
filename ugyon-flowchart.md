@@ -1,4 +1,4 @@
-# Ugyon / OBILAK — System Flowchart
+# Ugyon  — System Flowchart
 
 ## 1. Master System Flowchart (End-to-End)
 
